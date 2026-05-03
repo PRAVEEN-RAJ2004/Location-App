@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4FF"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📍 Location Info"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fetch your current location details"
+            android:textSize="14sp"
+            android:textColor="#607D8B"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Fetch Button -->
+        <Button
+            android:id="@+id/btnFetchLocation"
+            android:layout_width="220dp"
+            android:layout_height="52dp"
+            android:text="Get My Location"
+            android:textSize="16sp"
+            android:backgroundTint="#3F51B5"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Progress -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tap the button to fetch location"
+            android:textSize="14sp"
+            android:textColor="#546E7A"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Coordinates Card -->
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🌐 Coordinates"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A237E"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView android:id="@+id/tvLatitude"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Latitude:   —"
+                    android:textSize="15sp"
+                    android:textColor="#37474F"
+                    android:fontFamily="monospace"
+                    android:layout_marginBottom="6dp"/>
+
+                <TextView android:id="@+id/tvLongitude"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Longitude: —"
+                    android:textSize="15sp"
+                    android:textColor="#37474F"
+                    android:fontFamily="monospace"
+                    android:layout_marginBottom="6dp"/>
+
+                <TextView android:id="@+id/tvAccuracy"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Accuracy:  —"
+                    android:textSize="15sp"
+                    android:textColor="#37474F"
+                    android:fontFamily="monospace"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Address Card -->
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🏠 Address Details"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A237E"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView android:id="@+id/tvAddress"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Address:  —"
+                    android:textSize="14sp"
+                    android:textColor="#37474F"
+                    android:layout_marginBottom="6dp"/>
+
+                <TextView android:id="@+id/tvCity"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="City:        —"
+                    android:textSize="14sp"
+                    android:textColor="#37474F"
+                    android:layout_marginBottom="6dp"/>
+
+                <TextView android:id="@+id/tvState"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="State:      —"
+                    android:textSize="14sp"
+                    android:textColor="#37474F"
+                    android:layout_marginBottom="6dp"/>
+
+                <TextView android:id="@+id/tvCountry"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Country: —"
+                    android:textSize="14sp"
+                    android:textColor="#37474F"
+                    android:layout_marginBottom="6dp"/>
+
+                <TextView android:id="@+id/tvZipCode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="ZIP Code: —"
+                    android:textSize="14sp"
+                    android:textColor="#37474F"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Share Button -->
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="220dp"
+            android:layout_height="52dp"
+            android:text="📤 Share Location"
+            android:textSize="15sp"
+            android:backgroundTint="#00897B"
+            android:textColor="#FFFFFF"
+            android:enabled="false"
+            android:layout_marginBottom="32dp"/>
+
+    </LinearLayout>
+</ScrollView>
